@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <script src="https://cdn.tailwindcss.com">
 </script>
 <script>
@@ -212,18 +213,27 @@
   .stagger-2 { animation-delay: 0.2s; }
   .stagger-3 { animation-delay: 0.3s; }
   .stagger-4 { animation-delay: 0.4s; }
-  /* تقليل أحجام الخطوط للشاشات الصغيرة (480px أو أقل) */
+  /* تحجيم الخطوط للشاشات الصغيرة (480px أو أقل) */
   @media (max-width: 480px) {
-    h1, h2, h3, h4, h5, h6,
-    .text-6xl, .text-5xl, .text-4xl, .text-3xl, .text-2xl {
-      font-size: calc(1em + 2px) !important;
+    /* العناوين الرئيسية */
+    h1, h2,
+    .text-6xl, .text-5xl, .text-4xl {
+      font-size: 1.75rem !important;
     }
-    p, span, div, button, a, li, td, th,
-    .text-xl, .text-lg, .text-base, .text-sm, .text-xs {
-      font-size: calc(1em - 1px) !important;
+    /* العناوين الفرعية */
+    h3, h4, h5, h6,
+    .text-3xl, .text-2xl {
+      font-size: 1.375rem !important;
     }
-    .pricing-card * {
-      font-size: calc(1em + 0px) !important;
+    /* العناصر */
+    p, div, button, a, li, td, th,
+    .text-xl, .text-lg, .text-base {
+      font-size: 0.9375rem !important;
+    }
+    /* الـ span */
+    span,
+    .text-sm, .text-xs {
+      font-size: 0.8125rem !important;
     }
   }
 </style>
@@ -242,9 +252,9 @@
         <span class="text-sm text-gray-300 font-medium">مكتب المستقبل ون سوفت</span>
       </div>
       <div class="flex justify-center mb-6">
-        <img src="logo.png" alt="شعار مكتب المستقبل ون سوفت" class="h-20 sm:h-24 lg:h-28 w-auto object-contain">
+        <img src="logo.png" alt="شعار مكتب المستقبل ون سوفت" class="h-20 sm:h-24 lg:h-28 w-auto object-contain rounded-2xl" style="opacity:0.9">
       </div>
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight mb-4">
+      <h1 class="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight mb-4">
         <span class="gradient-text">باقات الهوية المؤسسية</span>
       </h1>
       <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
@@ -262,7 +272,7 @@
           <span class="text-xs font-bold text-gray-400 uppercase tracking-wider">الباقة الأساسية</span>
           <span class="px-3 py-1 rounded-full text-xs font-bold bg-gray-800 text-gray-300 border border-gray-700">الرقمية</span>
         </div>
-        <h3 class="text-2xl font-bold mb-2 text-white">الباقة الرقمية والتعريفية</h3>
+        <h3 class="text-3xl font-bold mb-2 text-white">الباقة الرقمية والتعريفية</h3>
         <p class="text-sm text-gray-400 mb-6 leading-relaxed">مخصصة للتواجد الرقمي الأولي وتوثيق المشاريع</p>
         <div class="mb-6">
           <span class="text-4xl font-black price-shimmer">10,000</span>
@@ -309,7 +319,7 @@
           <span class="text-xs font-bold text-electric-cyan uppercase tracking-wider">الباقة المتوسطة</span>
           <span class="px-3 py-1 rounded-full text-xs font-bold bg-electric-cyan/10 text-electric-cyan border border-electric-cyan/30">القرطاسية</span>
         </div>
-        <h3 class="text-2xl font-bold mb-2 text-white">باقة القرطاسية والمراسلات الأساسية</h3>
+        <h3 class="text-3xl font-bold mb-2 text-white">باقة القرطاسية والمراسلات الأساسية</h3>
         <p class="text-sm text-gray-400 mb-6 leading-relaxed">التركيز على الأصول الورقية اللازمة لتوقيع العقود والمراسلات الرسمية</p>
         <div class="mb-6">
           <span class="text-4xl font-black price-shimmer">18,000</span>
@@ -356,7 +366,7 @@
           <span class="text-xs font-bold text-emerald-light uppercase tracking-wider">الباقة البريميوم</span>
           <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald/10 text-emerald-light border border-emerald/30">المؤسسية</span>
         </div>
-        <h3 class="text-2xl font-bold mb-2 text-white">باقة الهوية المؤسسية والأصول المركّزة</h3>
+        <h3 class="text-3xl font-bold mb-2 text-white">باقة الهوية المؤسسية والأصول المركّزة</h3>
         <p class="text-sm text-gray-400 mb-6 leading-relaxed">الأصول الأكثر فخامة وتأثيراً لضمان بيئة عمل أنيقة ومظهر احترافي متكامل</p>
         <div class="mb-6">
           <span class="text-4xl font-black price-shimmer emerald">25,000</span>
@@ -417,7 +427,7 @@
   <section class="px-4 sm:px-6 lg:px-8 pb-20">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-10 opacity-0 animate-fade-in-up stagger-4">
-        <h2 class="text-3xl font-bold mb-3">
+        <h2 class="text-4xl font-bold mb-3">
           <span class="gradient-text">جدول المقارنة التفصيلي</span>
         </h2>
         <p class="text-gray-400">قارن بين الباقات واختر ما يناسب احتياجات مؤسستك</p>
@@ -569,7 +579,7 @@
   <section class="px-4 sm:px-6 lg:px-8 pb-16">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-8 opacity-0 animate-fade-in-up stagger-4">
-        <h2 class="text-3xl font-bold mb-3">
+        <h2 class="text-4xl font-bold mb-3">
           <span class="gradient-text">نموذج الهوية المؤسسية</span>
         </h2>
         <p class="text-gray-400">تصميم احترافي متكامل يعكس هوية مؤسستك</p>
